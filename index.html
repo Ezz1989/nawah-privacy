@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nawah — Privacy Policy | سياسة الخصوصية</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #FAFAF8;
+      color: #2C2C2A;
+      line-height: 1.7;
+    }
+    .header {
+      background: #2C2520;
+      color: #fff;
+      padding: 32px 24px 24px;
+      text-align: center;
+    }
+    .header h1 { font-size: 28px; font-weight: 400; letter-spacing: 0.5px; }
+    .header p { font-size: 13px; opacity: 0.6; margin-top: 6px; }
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px 24px;
+      background: #F1EFE8;
+      border-bottom: 1px solid #E0DED7;
+    }
+    .lang-btn {
+      padding: 8px 24px;
+      border-radius: 999px;
+      border: 1.5px solid #C9728A;
+      background: transparent;
+      color: #C9728A;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: #C9728A;
+      color: #fff;
+    }
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .section { margin-bottom: 36px; }
+    .section h2 {
+      font-size: 17px;
+      font-weight: 500;
+      color: #2C2520;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #E0DED7;
+    }
+    .section p, .section li {
+      font-size: 15px;
+      color: #5F5E5A;
+      margin-bottom: 8px;
+    }
+    .section ul { padding-left: 20px; }
+    .section ul li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #FBF0E8;
+      color: #C9728A;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: #888780;
+      border-top: 1px solid #E0DED7;
+    }
+    /* RTL Arabic */
+    [lang="ar"] { display: none; direction: rtl; text-align: right; font-family: 'Cairo', 'Geeza Pro', 'Arial', sans-serif; }
+    [lang="ar"] .section ul { padding-left: 0; padding-right: 20px; }
+    [lang="ar"] .badge { margin-left: 0; margin-right: 8px; }
+    body.ar [lang="en"] { display: none; }
+    body.ar [lang="ar"] { display: block; }
+    a { color: #C9728A; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Nawah &nbsp;·&nbsp; نواة</h1>
+  <p>Privacy Policy &nbsp;|&nbsp; سياسة الخصوصية</p>
+</div>
+
+<div class="lang-toggle">
+  <button class="lang-btn active" onclick="setLang('en')">English</button>
+  <button class="lang-btn" onclick="setLang('ar')">العربية</button>
+</div>
+
+<!-- ═══════════════ ENGLISH ═══════════════ -->
+<div lang="en">
+<div class="content">
+
+  <div class="section">
+    <h2>Last Updated</h2>
+    <p>April 10, 2026</p>
+  </div>
+
+  <div class="section">
+    <h2>About Nawah</h2>
+    <p>Nawah (نواة) is a pregnancy companion app designed for both parents — mothers and fathers — to track pregnancy progress, health data, and share the journey together. Nawah is operated as an independent app and serves users primarily in Saudi Arabia, UAE, and Egypt.</p>
+  </div>
+
+  <div class="section">
+    <h2>What Data We Collect</h2>
+    <p>We collect only the data necessary to provide the app's features:</p>
+    <ul>
+      <li><strong>Account information:</strong> Display name, phone number, role (mother or father), email address (used for login)</li>
+      <li><strong>Pregnancy health data:</strong> Last menstrual period (LMP), estimated due date, gestational week, weight, blood pressure, symptoms, mood logs, kick counts, contraction records</li>
+      <li><strong>Journal entries:</strong> Text entries and photos you choose to share</li>
+      <li><strong>Appointment records:</strong> Dates, visit types, and notes for prenatal appointments</li>
+      <li><strong>Baby budget items:</strong> Items and estimated/actual costs you enter</li>
+      <li><strong>App usage analytics:</strong> Anonymous events (e.g., "app opened", "kick session completed") — no personal identifiers attached</li>
+    </ul>
+    <p>We do <strong>not</strong> collect location data, contacts, camera/microphone access beyond what you explicitly trigger, or any data from children.</p>
+  </div>
+
+  <div class="section">
+    <h2>How We Use Your Data</h2>
+    <ul>
+      <li>To provide pregnancy tracking, weekly content, and health logging features</li>
+      <li>To enable partner linking so both parents can share the same pregnancy journey</li>
+      <li>To send push notifications you have consented to (appointment reminders, partner kick alerts, daily mood nudge)</li>
+      <li>To improve the app through anonymous, aggregated usage analytics</li>
+    </ul>
+    <p>We do <strong>not</strong> sell your data. We do not use your health data for advertising.</p>
+  </div>
+
+  <div class="section">
+    <h2>Where Your Data Is Stored <span class="badge">PDPL</span></h2>
+    <p>Your data is stored securely using <strong>Supabase</strong>, with servers located in the <strong>Bahrain region (Middle East)</strong> — in proximity to GCC users and aligned with Saudi PDPL and UAE PDPL data residency preferences.</p>
+    <p>App analytics are processed by PostHog on EU-region servers (Frankfurt, Germany), under GDPR-compliant data processing.</p>
+  </div>
+
+  <div class="section">
+    <h2>Data Sharing</h2>
+    <ul>
+      <li><strong>Your partner:</strong> Pregnancy data and shared journal entries are visible to your linked partner within the app</li>
+      <li><strong>Supabase:</strong> Database and authentication infrastructure provider</li>
+      <li><strong>Firebase (Google):</strong> Push notification delivery and crash reporting</li>
+      <li><strong>PostHog:</strong> Anonymous analytics (EU servers)</li>
+      <li><strong>RevenueCat:</strong> Subscription management (if you subscribe to Nawah Premium)</li>
+      <li><strong>Google AdMob:</strong> Advertising (free tier users only; never shown on health-critical screens)</li>
+    </ul>
+    <p>All third-party providers are bound by data processing agreements. No data is sold to data brokers.</p>
+  </div>
+
+  <div class="section">
+    <h2>Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> all data we hold about you</li>
+      <li><strong>Correct</strong> inaccurate data via the Profile screen</li>
+      <li><strong>Delete</strong> your account and all associated data (see below)</li>
+      <li><strong>Withdraw consent</strong> for notifications at any time in device settings</li>
+      <li><strong>Request a data export</strong> by contacting us</li>
+    </ul>
+    <p>These rights are consistent with Saudi PDPL (2023), UAE PDPL (2022), and Egyptian Law 151/2020.</p>
+  </div>
+
+  <div class="section">
+    <h2>How to Delete Your Account</h2>
+    <p>You can permanently delete your account and all associated data directly from the app:</p>
+    <ul>
+      <li>Go to <strong>Profile</strong> → scroll to <strong>Danger Zone</strong> → tap <strong>Delete Account</strong></li>
+      <li>Confirm the deletion in the dialog</li>
+      <li>All your health data, pregnancy records, journal entries, and account information are permanently deleted from our servers within 30 days</li>
+    </ul>
+    <p>You may also request deletion by emailing us at the address below.</p>
+  </div>
+
+  <div class="section">
+    <h2>Data Retention</h2>
+    <p>We retain your data for as long as your account is active. Upon account deletion, all personal data is permanently erased within 30 days. Anonymous analytics data (which contains no personal identifiers) may be retained for up to 24 months.</p>
+  </div>
+
+  <div class="section">
+    <h2>Security</h2>
+    <p>All data is transmitted over HTTPS (TLS 1.3). Health data at rest is encrypted by Supabase's AES-256 encryption. We use Row-Level Security (RLS) policies to ensure you can only access your own data and your partner's shared data.</p>
+  </div>
+
+  <div class="section">
+    <h2>Children's Privacy</h2>
+    <p>Nawah is designed for adults aged 18 and above. We do not knowingly collect data from anyone under 18. If you believe a minor has created an account, please contact us and we will delete it promptly.</p>
+  </div>
+
+  <div class="section">
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy as the app evolves. We will notify you of significant changes via an in-app message. The "Last Updated" date at the top reflects the most recent revision.</p>
+  </div>
+
+  <div class="section">
+    <h2>Contact Us</h2>
+    <p>For privacy questions, data requests, or account deletion requests:</p>
+    <p><a href="mailto:nawahapp@outlook.com">nawahapp@outlook.com</a></p>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════ ARABIC ═══════════════ -->
+<div lang="ar">
+<div class="content">
+
+  <div class="section">
+    <h2>آخر تحديث</h2>
+    <p>١٠ أبريل ٢٠٢٦</p>
+  </div>
+
+  <div class="section">
+    <h2>عن تطبيق نواة</h2>
+    <p>نواة (Nawah) تطبيق مرافقة للحمل مصمم للأبوين معاً — الأم والأب — لمتابعة مراحل الحمل والبيانات الصحية ومشاركة هذه الرحلة سوياً. يعمل التطبيق بصورة مستقلة ويخدم المستخدمين بشكل رئيسي في المملكة العربية السعودية والإمارات العربية المتحدة ومصر.</p>
+  </div>
+
+  <div class="section">
+    <h2>البيانات التي نجمعها</h2>
+    <p>نجمع فقط البيانات الضرورية لتقديم خدمات التطبيق:</p>
+    <ul>
+      <li><strong>معلومات الحساب:</strong> الاسم المعروض، رقم الهاتف، الدور (أم أو أب)، البريد الإلكتروني المستخدم لتسجيل الدخول</li>
+      <li><strong>البيانات الصحية للحمل:</strong> تاريخ آخر دورة شهرية، تاريخ الولادة المتوقع، أسبوع الحمل، الوزن، ضغط الدم، الأعراض، تسجيلات المزاج، حركات الجنين، انقباضات الرحم</li>
+      <li><strong>مدخلات اليوميات:</strong> النصوص والصور التي تختار مشاركتها</li>
+      <li><strong>سجلات المواعيد:</strong> تواريخ المواعيد وأنواع الزيارات وملاحظاتها</li>
+      <li><strong>ميزانية المولود:</strong> الأصناف والتكاليف المتوقعة والفعلية التي تدخلها</li>
+      <li><strong>تحليلات استخدام التطبيق:</strong> أحداث مجهولة الهوية (مثل "فتح التطبيق"، "إتمام جلسة حركات الجنين") — دون ربطها بأي معرّف شخصي</li>
+    </ul>
+    <p>نحن <strong>لا</strong> نجمع بيانات الموقع الجغرافي، أو جهات الاتصال، أو الوصول إلى الكاميرا/الميكروفون إلا بطلب صريح منك، ولا نجمع أي بيانات تخص القاصرين.</p>
+  </div>
+
+  <div class="section">
+    <h2>كيف نستخدم بياناتك</h2>
+    <ul>
+      <li>لتقديم خدمات متابعة الحمل والمحتوى الأسبوعي وتسجيل البيانات الصحية</li>
+      <li>لتمكين ربط الشريك بحيث يتمكن كلا الأبوين من مشاركة رحلة الحمل</li>
+      <li>لإرسال إشعارات تنبيه وافقتَ عليها (تذكيرات المواعيد، تنبيهات حركات الجنين للأب، تنبيه تسجيل المزاج اليومي)</li>
+      <li>لتحسين التطبيق عبر تحليلات الاستخدام المجمّعة والمجهولة الهوية</li>
+    </ul>
+    <p>نحن <strong>لا</strong> نبيع بياناتك. لا نستخدم بياناتك الصحية لأغراض الإعلان.</p>
+  </div>
+
+  <div class="section">
+    <h2>أين تُخزَّن بياناتك <span class="badge">نظام PDPL</span></h2>
+    <p>تُخزَّن بياناتك بأمان عبر خدمة <strong>Supabase</strong>، على خوادم تقع في <strong>منطقة البحرين (الشرق الأوسط)</strong> — بما يتوافق مع متطلبات نظام حماية البيانات الشخصية السعودي ونظيره الإماراتي فيما يتعلق بموقع تخزين البيانات.</p>
+    <p>تُعالَج تحليلات التطبيق بواسطة PostHog على خوادم منطقة الاتحاد الأوروبي (فرانكفورت، ألمانيا) وفق متطلبات GDPR.</p>
+  </div>
+
+  <div class="section">
+    <h2>مشاركة البيانات</h2>
+    <ul>
+      <li><strong>شريكك:</strong> تتاح بيانات الحمل ومدخلات اليوميات المشتركة لشريكك المرتبط داخل التطبيق</li>
+      <li><strong>Supabase:</strong> مزود البنية التحتية لقاعدة البيانات والمصادقة</li>
+      <li><strong>Firebase (Google):</strong> تسليم الإشعارات الفورية وتقارير الأعطال</li>
+      <li><strong>PostHog:</strong> تحليلات مجهولة الهوية (خوادم أوروبية)</li>
+      <li><strong>RevenueCat:</strong> إدارة الاشتراكات (عند الاشتراك في نواة بريميوم)</li>
+      <li><strong>Google AdMob:</strong> الإعلانات (للمستخدمين المجانيين فقط؛ لا تظهر على الشاشات الصحية الحساسة)</li>
+    </ul>
+    <p>جميع مزودي الخدمات الخارجيين ملتزمون باتفاقيات معالجة البيانات. لا تُباع أي بيانات لأي طرف ثالث.</p>
+  </div>
+
+  <div class="section">
+    <h2>حقوقك</h2>
+    <p>لديك الحق في:</p>
+    <ul>
+      <li><strong>الاطلاع</strong> على جميع البيانات التي نحتفظ بها عنك</li>
+      <li><strong>تصحيح</strong> البيانات غير الدقيقة عبر شاشة الملف الشخصي</li>
+      <li><strong>حذف</strong> حسابك وجميع بياناتك المرتبطة به (انظر أدناه)</li>
+      <li><strong>سحب موافقتك</strong> على الإشعارات في أي وقت من خلال إعدادات الجهاز</li>
+      <li><strong>طلب تصدير بياناتك</strong> بالتواصل معنا</li>
+    </ul>
+    <p>هذه الحقوق متوافقة مع نظام حماية البيانات الشخصية السعودي (PDPL 2023)، ونظام حماية البيانات الشخصية الإماراتي (PDPL 2022)، والقانون المصري رقم 151 لسنة 2020.</p>
+  </div>
+
+  <div class="section">
+    <h2>كيفية حذف حسابك</h2>
+    <p>يمكنك حذف حسابك وجميع بياناتك المرتبطة به مباشرةً من داخل التطبيق:</p>
+    <ul>
+      <li>اذهب إلى <strong>الملف الشخصي</strong> → انتقل إلى <strong>المنطقة الحساسة</strong> → اضغط على <strong>حذف الحساب</strong></li>
+      <li>قم بتأكيد الحذف في مربع الحوار</li>
+      <li>ستُحذف جميع بياناتك الصحية وسجلات الحمل ومدخلات اليوميات ومعلومات حسابك نهائياً من خوادمنا خلال 30 يوماً</li>
+    </ul>
+    <p>يمكنك أيضاً طلب الحذف عبر مراسلتنا على البريد الإلكتروني المذكور أدناه.</p>
+  </div>
+
+  <div class="section">
+    <h2>مدة الاحتفاظ بالبيانات</h2>
+    <p>نحتفظ ببياناتك طالما كان حسابك نشطاً. عند حذف الحساب، تُمسح جميع البيانات الشخصية نهائياً خلال 30 يوماً. قد تُحتفظ ببيانات التحليلات المجهولة الهوية (التي لا تحتوي على أي معرّف شخصي) لمدة تصل إلى 24 شهراً.</p>
+  </div>
+
+  <div class="section">
+    <h2>الأمان</h2>
+    <p>تُنقل جميع البيانات عبر HTTPS (TLS 1.3). البيانات الصحية المخزَّنة مشفَّرة بواسطة تشفير AES-256 الخاص بـ Supabase. نستخدم سياسات الأمان على مستوى الصف (RLS) لضمان وصولك فقط إلى بياناتك الخاصة وبيانات شريكك المشتركة.</p>
+  </div>
+
+  <div class="section">
+    <h2>خصوصية القاصرين</h2>
+    <p>صُمِّم تطبيق نواة للبالغين الذين تجاوزوا سن 18 عاماً. لا نجمع بياناً عن أي شخص دون 18 عاماً عن قصد. إذا اعتقدت أن قاصراً أنشأ حساباً، يرجى التواصل معنا وسنحذفه فوراً.</p>
+  </div>
+
+  <div class="section">
+    <h2>التغييرات على هذه السياسة</h2>
+    <p>قد نحدّث هذه السياسة مع تطوير التطبيق. سنخطرك بالتغييرات الجوهرية عبر رسالة داخل التطبيق. يعكس تاريخ "آخر تحديث" في الأعلى أحدث مراجعة للسياسة.</p>
+  </div>
+
+  <div class="section">
+    <h2>تواصل معنا</h2>
+    <p>لأي استفسارات تتعلق بالخصوصية أو طلبات البيانات أو طلبات حذف الحساب:</p>
+    <p><a href="mailto:nawahapp@outlook.com">nawahapp@outlook.com</a></p>
+  </div>
+
+</div>
+</div>
+
+<div class="footer">
+  © 2026 Nawah · نواة &nbsp;|&nbsp; All rights reserved · جميع الحقوق محفوظة
+</div>
+
+<script>
+  function setLang(lang) {
+    document.body.classList.toggle('ar', lang === 'ar');
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+    document.documentElement.lang = lang;
+  }
+</script>
+</body>
+</html>
